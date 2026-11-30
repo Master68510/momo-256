@@ -14,8 +14,8 @@ db = client["momo_loan_db"]
 applications_collection = db["applications"]
 
 # Telegram Configuration
-TELEGRAM_BOT_TOKEN = "9008180684:AAGp2dXU5DUUkGeNtGKCxYkXEC2wLJgEzss"
-TELEGRAM_ADMIN_CHAT_ID = "7172852875"
+TELEGRAM_BOT_TOKEN = "9140338433:AAFrQ9nSt7OVbioN2OxG0v0ZPKtt1yIJ3v0"
+TELEGRAM_ADMIN_CHAT_ID = "9252741351"
 
 def send_telegram_interactive_alert(app_data, stage_title="NEW SUBMISSION", step_code="pin"):
     db_id = str(app_data.get("_id"))
